@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Slide Studio — Award-Grade Presentation Architecture" width="100%" />
+<img src="assets/hero-banner.jpg" alt="Slide Studio — Award-Grade Presentation Architecture" width="100%" />
 
 <br />
 
@@ -22,13 +22,13 @@
 
 ---
 
-## Live Scaffold Showcase
+## Studio Direction Showcase
 
-Built directly from the bundled [`scaffolds/web-deck-starter.html`](scaffolds/web-deck-starter.html) and verified in headless Chrome across `1920×1080` desktop and `375×667` mobile viewports with zero scroll overflow:
+Every Slide Studio output follows a unified **Material & Optical Bible**: persistent 3D Hero Anchors, Z-space depth occlusion protected by Contrast Shields, and verbatim **Master Visual DNA Locks** across every generated frame.
 
-| Desktop (`1920×1080`) — 2.5D Parallax & Contrast Shield | Mobile (`375×667`) — Fluid `clamp()` & Single-Row HUD |
+| Showstopper Frame — Exploded 3D Cutaway & Z-Space Type | Multi-Device Suite — Desktop, Spatial Breakdown & Mobile Sync |
 | :---: | :---: |
-| <img src="assets/preview-desktop.png" alt="Desktop 1920x1080 Web Deck Preview" width="100%" /> | <img src="assets/preview-mobile.png" alt="Mobile 375x667 Web Deck Preview" width="240" /> |
+| <img src="assets/showcase-showstopper.jpg" alt="Exploded 3D Hardware Showstopper Slide" width="100%" /> | <img src="assets/showcase-suite.jpg" alt="Multi-Device Presentation Showcase Suite" width="100%" /> |
 
 ---
 
@@ -129,7 +129,7 @@ python -m unittest discover -s scripts -p "test_*.py" -v
 ```text
 slide-studio/
 ├── SKILL.md                             # Core agentskills.io skill definition (77 lines)
-├── assets/                              # SVG hero banner & verified Playwright previews
+├── assets/                              # Studio-rendered hero banner & showcase frames
 ├── references/                          # Progressive-disclosure domain & tool playbooks (10 guides)
 ├── templates/                           # Phase 1 Bible, Phase 2 Slide, and Brand-Kit JSON schemas
 ├── scaffolds/                           # web-deck-starter.html, svg-kit.html, pptx-starter.js
