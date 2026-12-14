@@ -1,0 +1,12 @@
+{
+  "brandName": "Kestrel Robotics",
+  "primaryBackground": "#0B0D10",
+  "elevatedSurface": "#151921",
+  "primaryAccent": "#D97736",
+  "secondaryAccent": "#7CA6B8",
+  "primaryInk": "#F2EFE9",
+  "mutedInk": "#9BA3B0",
+  "displayFont": "Cambria",
+  "bodyFont": "Arial",
+  "logoPath": "assets/kestrel-mark.svg"
+}
